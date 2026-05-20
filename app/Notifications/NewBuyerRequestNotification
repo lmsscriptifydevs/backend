@@ -1,0 +1,60 @@
+<?php
+
+namespace App\Notifications;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Notifications\Messages\MailMessage;
+use Illuminate\Notifications\Notification;
+
+class NewBuyerRequestNotification extends Notification implements ShouldQueue
+{
+    use Queueable;
+
+    protected $buyer;
+    protected $client;
+
+    /**
+     * Controller se $buyer (request data) aur $client (user) pass ho rahe hain
+     */
+    public function __construct($buyer, $client)
+    {
+        $this->buyer = $buyer;
+        $this->client = $client;
+    }
+
+    public function via($notifiable)
+    {
+        // Database table mein save karne ke liye aur Email bhejne ke liye
+        return ['mail', 'database'];
+    }
+
+    public function toMail($notifiable)
+    {
+        $subject = '📩 New Invitation: ' . $this->buyer->title;
+
+        return (new MailMessage)
+            ->subject($subject)
+            ->greeting('Hello ' . $notifiable->fname . '!')
+            ->line('You have received a new private buyer request from **' . $this->client->fname . '**.')
+            ->line('**Request Details:**')
+            ->line('📌 Title: ' . $this->buyer->title)
+            ->line('💰 Budget: $' . $this->buyer->price)
+            ->line('📅 Date: ' . $this->buyer->date)
+            ->action('View Request', url('/buyer-requests/' . $this->buyer->id))
+            ->line('Log in to your account to submit your proposal.')
+            ->line('Thank you for using GrapeTask!');
+    }
+
+    public function toDatabase($notifiable)
+    {
+        // Ye data aapke DB table ke 'data' column mein jayega
+        return [
+            'buyer_request_id' => $this->buyer->id,
+            'message'    => "📩 New Invitation! " . $this->client->fname . " ne aapko '" . $this->buyer->title . "' ke liye invite kiya hai.",
+            'type'       => "buyer_request_invite",
+            'action_url' => "/buyer-requests/" . $this->buyer->id,
+            'price'      => $this->buyer->price
+        ];
+    }
+}

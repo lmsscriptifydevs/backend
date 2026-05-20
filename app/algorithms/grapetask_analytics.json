@@ -1,0 +1,961 @@
+{
+    "756": {
+        "gig_id": 756,
+        "seller_id": 1001,
+        "total_impressions": 26,
+        "total_reach": 13,
+        "unique_viewers": [
+            5644,
+            5642,
+            5807,
+            1610,
+            36864,
+            5907,
+            5629,
+            3491,
+            520,
+            4329,
+            5787,
+            36937,
+            37050
+        ]
+    },
+    "209": {
+        "gig_id": 209,
+        "seller_id": 345,
+        "total_impressions": 32,
+        "total_reach": 18,
+        "unique_viewers": [
+            5642,
+            5885,
+            5807,
+            4327,
+            36881,
+            36878,
+            36920,
+            5861,
+            5901,
+            5839,
+            36967,
+            36871,
+            4329,
+            2779,
+            37046,
+            37072,
+            5840,
+            4050
+        ]
+    },
+    "5229": {
+        "gig_id": 5229,
+        "seller_id": 5180,
+        "total_impressions": 4,
+        "total_reach": 3,
+        "unique_viewers": [
+            5923,
+            36985,
+            4015
+        ]
+    },
+    "5492": {
+        "gig_id": 5492,
+        "seller_id": 5644,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5642
+        ]
+    },
+    "5516": {
+        "gig_id": 5516,
+        "seller_id": 1001,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5644
+        ]
+    },
+    "5540": {
+        "gig_id": 5540,
+        "seller_id": 5908,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            3967
+        ]
+    },
+    "928": {
+        "gig_id": 928,
+        "seller_id": 530,
+        "total_impressions": 14,
+        "total_reach": 8,
+        "unique_viewers": [
+            5885,
+            36903,
+            36909,
+            629,
+            5901,
+            36938,
+            1145,
+            2225
+        ]
+    },
+    "5284": {
+        "gig_id": 5284,
+        "seller_id": 5069,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5644
+        ]
+    },
+    "5244": {
+        "gig_id": 5244,
+        "seller_id": 5069,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5644
+        ]
+    },
+    "5118": {
+        "gig_id": 5118,
+        "seller_id": 4971,
+        "total_impressions": 6,
+        "total_reach": 3,
+        "unique_viewers": [
+            5940,
+            36864,
+            2931
+        ]
+    },
+    "5393": {
+        "gig_id": 5393,
+        "seller_id": 5735,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5940
+        ]
+    },
+    "5137": {
+        "gig_id": 5137,
+        "seller_id": 5027,
+        "total_impressions": 5,
+        "total_reach": 1,
+        "unique_viewers": [
+            5807
+        ]
+    },
+    "5119": {
+        "gig_id": 5119,
+        "seller_id": 4925,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5807
+        ]
+    },
+    "185": {
+        "gig_id": 185,
+        "seller_id": 297,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            5807
+        ]
+    },
+    "4865": {
+        "gig_id": 4865,
+        "seller_id": 4095,
+        "total_impressions": 4,
+        "total_reach": 2,
+        "unique_viewers": [
+            5807,
+            1419
+        ]
+    },
+    "5126": {
+        "gig_id": 5126,
+        "seller_id": 4019,
+        "total_impressions": 12,
+        "total_reach": 5,
+        "unique_viewers": [
+            914,
+            4329,
+            36864,
+            4015,
+            36947
+        ]
+    },
+    "5203": {
+        "gig_id": 5203,
+        "seller_id": 4095,
+        "total_impressions": 2,
+        "total_reach": 2,
+        "unique_viewers": [
+            914,
+            1035
+        ]
+    },
+    "5526": {
+        "gig_id": 5526,
+        "seller_id": 914,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            1245
+        ]
+    },
+    "5305": {
+        "gig_id": 5305,
+        "seller_id": 5195,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            4101
+        ]
+    },
+    "5523": {
+        "gig_id": 5523,
+        "seller_id": 5882,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            3979
+        ]
+    },
+    "5472": {
+        "gig_id": 5472,
+        "seller_id": 5822,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            3979
+        ]
+    },
+    "5198": {
+        "gig_id": 5198,
+        "seller_id": 5131,
+        "total_impressions": 5,
+        "total_reach": 2,
+        "unique_viewers": [
+            4015,
+            36864
+        ]
+    },
+    "5471": {
+        "gig_id": 5471,
+        "seller_id": 5822,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            3735
+        ]
+    },
+    "5239": {
+        "gig_id": 5239,
+        "seller_id": 5203,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36852
+        ]
+    },
+    "5040": {
+        "gig_id": 5040,
+        "seller_id": 367,
+        "total_impressions": 10,
+        "total_reach": 5,
+        "unique_viewers": [
+            314,
+            3933,
+            220,
+            36937,
+            4015
+        ]
+    },
+    "5218": {
+        "gig_id": 5218,
+        "seller_id": 3462,
+        "total_impressions": 3,
+        "total_reach": 2,
+        "unique_viewers": [
+            36858,
+            4015
+        ]
+    },
+    "5268": {
+        "gig_id": 5268,
+        "seller_id": 5242,
+        "total_impressions": 3,
+        "total_reach": 2,
+        "unique_viewers": [
+            36858,
+            36967
+        ]
+    },
+    "5607": {
+        "gig_id": 5607,
+        "seller_id": 36864,
+        "total_impressions": 12,
+        "total_reach": 1,
+        "unique_viewers": [
+            36874
+        ]
+    },
+    "5105": {
+        "gig_id": 5105,
+        "seller_id": 412,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            4327
+        ]
+    },
+    "5374": {
+        "gig_id": 5374,
+        "seller_id": 314,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36887
+        ]
+    },
+    "5257": {
+        "gig_id": 5257,
+        "seller_id": 5286,
+        "total_impressions": 3,
+        "total_reach": 2,
+        "unique_viewers": [
+            4070,
+            1135
+        ]
+    },
+    "5112": {
+        "gig_id": 5112,
+        "seller_id": 4915,
+        "total_impressions": 4,
+        "total_reach": 2,
+        "unique_viewers": [
+            2960,
+            36945
+        ]
+    },
+    "5263": {
+        "gig_id": 5263,
+        "seller_id": 5345,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36903
+        ]
+    },
+    "5543": {
+        "gig_id": 5543,
+        "seller_id": 5917,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            2931
+        ]
+    },
+    "5108": {
+        "gig_id": 5108,
+        "seller_id": 3447,
+        "total_impressions": 9,
+        "total_reach": 5,
+        "unique_viewers": [
+            1135,
+            36891,
+            5207,
+            5901,
+            661
+        ]
+    },
+    "5232": {
+        "gig_id": 5232,
+        "seller_id": 5140,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5907
+        ]
+    },
+    "4830": {
+        "gig_id": 4830,
+        "seller_id": 4226,
+        "total_impressions": 10,
+        "total_reach": 2,
+        "unique_viewers": [
+            5629,
+            4333
+        ]
+    },
+    "5592": {
+        "gig_id": 5592,
+        "seller_id": 36858,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5895
+        ]
+    },
+    "5415": {
+        "gig_id": 5415,
+        "seller_id": 5769,
+        "total_impressions": 4,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5197": {
+        "gig_id": 5197,
+        "seller_id": 4297,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5445": {
+        "gig_id": 5445,
+        "seller_id": 5798,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5482": {
+        "gig_id": 5482,
+        "seller_id": 4924,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            2138
+        ]
+    },
+    "5266": {
+        "gig_id": 5266,
+        "seller_id": 5170,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36860
+        ]
+    },
+    "5575": {
+        "gig_id": 5575,
+        "seller_id": 4101,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5588": {
+        "gig_id": 5588,
+        "seller_id": 1340,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            36923
+        ]
+    },
+    "5498": {
+        "gig_id": 5498,
+        "seller_id": 1306,
+        "total_impressions": 6,
+        "total_reach": 3,
+        "unique_viewers": [
+            36923,
+            4329,
+            4464
+        ]
+    },
+    "5645": {
+        "gig_id": 5645,
+        "seller_id": 36915,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36944
+        ]
+    },
+    "4692": {
+        "gig_id": 4692,
+        "seller_id": 4015,
+        "total_impressions": 8,
+        "total_reach": 4,
+        "unique_viewers": [
+            5907,
+            36967,
+            36984,
+            5207
+        ]
+    },
+    "5604": {
+        "gig_id": 5604,
+        "seller_id": 5863,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5785
+        ]
+    },
+    "5230": {
+        "gig_id": 5230,
+        "seller_id": 5180,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5901
+        ]
+    },
+    "5629": {
+        "gig_id": 5629,
+        "seller_id": 1135,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            1230
+        ]
+    },
+    "5630": {
+        "gig_id": 5630,
+        "seller_id": 4569,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            3716
+        ]
+    },
+    "4689": {
+        "gig_id": 4689,
+        "seller_id": 4015,
+        "total_impressions": 11,
+        "total_reach": 5,
+        "unique_viewers": [
+            5907,
+            36985,
+            2646,
+            2305,
+            5207
+        ]
+    },
+    "5527": {
+        "gig_id": 5527,
+        "seller_id": 3065,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            5907
+        ]
+    },
+    "5278": {
+        "gig_id": 5278,
+        "seller_id": 4235,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5907
+        ]
+    },
+    "5317": {
+        "gig_id": 5317,
+        "seller_id": 2703,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36924
+        ]
+    },
+    "5131": {
+        "gig_id": 5131,
+        "seller_id": 5019,
+        "total_impressions": 4,
+        "total_reach": 2,
+        "unique_viewers": [
+            5901,
+            36985
+        ]
+    },
+    "5104": {
+        "gig_id": 5104,
+        "seller_id": 3897,
+        "total_impressions": 6,
+        "total_reach": 3,
+        "unique_viewers": [
+            5901,
+            5207,
+            275
+        ]
+    },
+    "305": {
+        "gig_id": 305,
+        "seller_id": 273,
+        "total_impressions": 49,
+        "total_reach": 18,
+        "unique_viewers": [
+            5629,
+            4327,
+            36903,
+            463,
+            5839,
+            2937,
+            4074,
+            5868,
+            4329,
+            4442,
+            36971,
+            530,
+            1804,
+            5907,
+            5901,
+            4464,
+            37017,
+            275
+        ]
+    },
+    "5664": {
+        "gig_id": 5664,
+        "seller_id": 36958,
+        "total_impressions": 3,
+        "total_reach": 2,
+        "unique_viewers": [
+            5807,
+            36871
+        ]
+    },
+    "5128": {
+        "gig_id": 5128,
+        "seller_id": 4945,
+        "total_impressions": 4,
+        "total_reach": 2,
+        "unique_viewers": [
+            520,
+            36967
+        ]
+    },
+    "963": {
+        "gig_id": 963,
+        "seller_id": 273,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            5629
+        ]
+    },
+    "5679": {
+        "gig_id": 5679,
+        "seller_id": 273,
+        "total_impressions": 5,
+        "total_reach": 3,
+        "unique_viewers": [
+            5629,
+            36903,
+            36923
+        ]
+    },
+    "2124": {
+        "gig_id": 2124,
+        "seller_id": 2138,
+        "total_impressions": 7,
+        "total_reach": 2,
+        "unique_viewers": [
+            36964,
+            4015
+        ]
+    },
+    "5529": {
+        "gig_id": 5529,
+        "seller_id": 2138,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36964
+        ]
+    },
+    "721": {
+        "gig_id": 721,
+        "seller_id": 520,
+        "total_impressions": 8,
+        "total_reach": 4,
+        "unique_viewers": [
+            4327,
+            36971,
+            5901,
+            37072
+        ]
+    },
+    "5288": {
+        "gig_id": 5288,
+        "seller_id": 5069,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            2251
+        ]
+    },
+    "5221": {
+        "gig_id": 5221,
+        "seller_id": 520,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36971
+        ]
+    },
+    "5653": {
+        "gig_id": 5653,
+        "seller_id": 36942,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36915
+        ]
+    },
+    "5711": {
+        "gig_id": 5711,
+        "seller_id": 1851,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            4074
+        ]
+    },
+    "4697": {
+        "gig_id": 4697,
+        "seller_id": 4015,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            629
+        ]
+    },
+    "5447": {
+        "gig_id": 5447,
+        "seller_id": 5799,
+        "total_impressions": 7,
+        "total_reach": 3,
+        "unique_viewers": [
+            629,
+            37046,
+            37040
+        ]
+    },
+    "5714": {
+        "gig_id": 5714,
+        "seller_id": 36915,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36945
+        ]
+    },
+    "5107": {
+        "gig_id": 5107,
+        "seller_id": 4940,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5169": {
+        "gig_id": 5169,
+        "seller_id": 5077,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            4015
+        ]
+    },
+    "5561": {
+        "gig_id": 5561,
+        "seller_id": 3979,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            371
+        ]
+    },
+    "5765": {
+        "gig_id": 5765,
+        "seller_id": 36958,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            36871
+        ]
+    },
+    "5770": {
+        "gig_id": 5770,
+        "seller_id": 1679,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            1680
+        ]
+    },
+    "5359": {
+        "gig_id": 5359,
+        "seller_id": 3009,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36999
+        ]
+    },
+    "5314": {
+        "gig_id": 5314,
+        "seller_id": 5609,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            4329
+        ]
+    },
+    "5122": {
+        "gig_id": 5122,
+        "seller_id": 4915,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5901
+        ]
+    },
+    "2310": {
+        "gig_id": 2310,
+        "seller_id": 2280,
+        "total_impressions": 12,
+        "total_reach": 6,
+        "unique_viewers": [
+            2779,
+            4015,
+            4329,
+            36971,
+            4464,
+            37072
+        ]
+    },
+    "5233": {
+        "gig_id": 5233,
+        "seller_id": 5127,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            210
+        ]
+    },
+    "5551": {
+        "gig_id": 5551,
+        "seller_id": 5940,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            5901
+        ]
+    },
+    "4726": {
+        "gig_id": 4726,
+        "seller_id": 4015,
+        "total_impressions": 4,
+        "total_reach": 1,
+        "unique_viewers": [
+            5901
+        ]
+    },
+    "2644": {
+        "gig_id": 2644,
+        "seller_id": 2225,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            4464
+        ]
+    },
+    "5111": {
+        "gig_id": 5111,
+        "seller_id": 4915,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            37050
+        ]
+    },
+    "5114": {
+        "gig_id": 5114,
+        "seller_id": 4963,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            37017
+        ]
+    },
+    "5746": {
+        "gig_id": 5746,
+        "seller_id": 37006,
+        "total_impressions": 2,
+        "total_reach": 1,
+        "unique_viewers": [
+            36935
+        ]
+    },
+    "5435": {
+        "gig_id": 5435,
+        "seller_id": 5785,
+        "total_impressions": 3,
+        "total_reach": 1,
+        "unique_viewers": [
+            37062
+        ]
+    },
+    "5666": {
+        "gig_id": 5666,
+        "seller_id": 520,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            37063
+        ]
+    },
+    "5240": {
+        "gig_id": 5240,
+        "seller_id": 5211,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36878
+        ]
+    },
+    "496": {
+        "gig_id": 496,
+        "seller_id": 275,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36903
+        ]
+    },
+    "5796": {
+        "gig_id": 5796,
+        "seller_id": 4464,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            37088
+        ]
+    },
+    "5798": {
+        "gig_id": 5798,
+        "seller_id": 2126,
+        "total_impressions": 1,
+        "total_reach": 1,
+        "unique_viewers": [
+            36993
+        ]
+    }
+}

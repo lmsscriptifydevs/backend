@@ -1,0 +1,57 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Block access to sensitive files and directories
+    RewriteRule ^\.env$ - [F,L]
+    RewriteRule ^\.git - [F,L]
+    RewriteRule ^composer\.(json|lock)$ - [F,L]
+    RewriteRule ^artisan$ - [F,L]
+    
+    # Redirect all route requests to index.php in the root folder
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+# Deny access to .env file
+<Files ".env">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Deny access to composer files
+<FilesMatch "^composer\.(json|lock)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Deny access to artisan
+<Files "artisan">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Deny directory browsing
+Options -Indexes
+
+# Deny access to sensitive directories
+<IfModule mod_alias.c>
+    RedirectMatch 403 /\.git
+    RedirectMatch 403 /\.env
+    RedirectMatch 403 /storage/(?!app/public/)
+    RedirectMatch 403 /bootstrap/cache
+    RedirectMatch 403 /vendor
+    RedirectMatch 403 /config
+    RedirectMatch 403 /database
+    RedirectMatch 403 /routes
+    RedirectMatch 403 /tests
+</IfModule>
+
+
+
+
+php_value upload_max_filesize 500M
+php_value post_max_size 510M
+php_value memory_limit 512M
+php_value max_execution_time 300
+php_value max_input_time 300
